@@ -54,7 +54,7 @@ pilot: true
 # Most workshops don't use extra pages. More information about extra
 # pages are included in the README:
 # https://github.com/carpentries/workshop-template#creating-extra-pages
-title: "Introduction to AI Applications for Plant Disease Detection with LambdaNative"
+title: "Introduction to AI Applications for Skin Disease Detection with LambdaNative"
 
 #------------------------------------------------------------
 # Incubator workshop settings (only relevant for workshops teaching a lesson
