@@ -280,8 +280,10 @@ address.
                 A tablet or phone using Android would also be useful for testing the applications, but these can
                 be shared between participants.
             {% else %}
-                Participants must have access to a computer with a
-                Mac, Linux, or Windows operating system (not a tablet, Chromebook, etc.) that they have administrative privileges on.
+                Participants must bring a laptop with a
+                Mac, Linux, or Windows operating system or a tablet that they have administrative privileges on.
+                A tablet or phone using Android would also be useful for testing the applications, but these can
+                be shared between participants.
             {% endif %}
             They should have a web browser that can run javascript.
             </p>
@@ -431,7 +433,7 @@ SURVEYS - DO NOT EDIT SURVEY LINKS
                 <h5 class="card-title">Pre-Workshop Survey</h5>
                 <p class="card-text">Please fill out this survey <strong>before attending</strong> the workshop.</p>
                 {% if site.carpentry == "incubator" %}
-                <a href="https://carpentries.typeform.com/to/wi32rS?slug=2026-09-19-linux-accra">Pre-workshop Survey</a>
+                <a href="https://carpentries.typeform.com/to/wi32rS?slug=2026-12-12-accra-linux">Pre-workshop Survey</a>
                 {% elsif site.incubator_pre_survey %}
                 <div class="alert alert-danger">
                 WARNING: you have defined custom pre- and/or post-survey links for
@@ -455,7 +457,7 @@ SURVEYS - DO NOT EDIT SURVEY LINKS
                 <h5 class="card-title">Post-Workshop Survey</h5>
                 <p class="card-text">Please fill out this survey <strong>before you leave</strong> the workshop.</p>
                 {% if site.carpentry == "incubator" %}
-                <a href="https://carpentries.typeform.com/to/UgVdRQ?slug=2026-09-19-linux-accra">Post-workshop Survey</a>
+                <a href="https://carpentries.typeform.com/to/UgVdRQ?slug=2026-12-12-accra-linux">Post-workshop Survey</a>
                 {% elsif site.incubator_post_survey %}
                 <div class="alert alert-danger">
                 WARNING: you have defined custom pre- and/or post-survey links for
