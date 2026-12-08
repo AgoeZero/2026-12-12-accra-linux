@@ -13,7 +13,7 @@ startdate: 2026-12-12      # machine-readable start date for the workshop in YYY
 enddate: 2026-12-12        # machine-readable end date for the workshop in YYYY-MM-DD format like 2015-01-02
 instructor: ["James Afful", "Benson Muite"] # boxed, comma-separated list of instructors' names as strings, like ["Kay McNulty", "Betty Jennings", "Betty Snyder"]
 helper: ["Brian Kyanjo", "Titus Nde Nyarko"]     # boxed, comma-separated list of helpers' names, like ["Marlyn Wescoff", "Fran Bilas", "Ruth Lichterman"]
-email: ["first@example.org","second@example.org"]    # boxed, comma-separated list of contact email addresses for the host, lead instructor, or whoever else is handling questions, like ["marlyn.wescoff@example.org", "fran.bilas@example.org", "ruth.lichterman@example.org"]
+email: ["benson_muite@emailplus.org"]    # boxed, comma-separated list of contact email addresses for the host, lead instructor, or whoever else is handling questions, like ["marlyn.wescoff@example.org", "fran.bilas@example.org", "ruth.lichterman@example.org"]
 # Optional variables
 collaborative_notes:  # URL for the workshop collaborative notes, e.g. an Etherpad or Google Docs document (e.g., https://pad.carpentries.org/2015-01-01-euphoria)
 eventbrite:           # alphanumeric key for Eventbrite registration, e.g., "1234567890AB" (if Eventbrite is being used)
@@ -433,7 +433,7 @@ SURVEYS - DO NOT EDIT SURVEY LINKS
                 <h5 class="card-title">Pre-Workshop Survey</h5>
                 <p class="card-text">Please fill out this survey <strong>before attending</strong> the workshop.</p>
                 {% if site.carpentry == "incubator" %}
-                <a href="https://carpentries.typeform.com/to/wi32rS?slug=2026-12-12-accra-CCRE">Pre-workshop Survey</a>
+                <a href="https://carpentries.typeform.com/to/wi32rS?slug=2026-12-12-accra-linux">Pre-workshop Survey</a>
                 {% elsif site.incubator_pre_survey %}
                 <div class="alert alert-danger">
                 WARNING: you have defined custom pre- and/or post-survey links for
@@ -457,7 +457,7 @@ SURVEYS - DO NOT EDIT SURVEY LINKS
                 <h5 class="card-title">Post-Workshop Survey</h5>
                 <p class="card-text">Please fill out this survey <strong>before you leave</strong> the workshop.</p>
                 {% if site.carpentry == "incubator" %}
-                <a href="https://carpentries.typeform.com/to/UgVdRQ?slug=2026-12-12-accra-CCRE">Post-workshop Survey</a>
+                <a href="https://carpentries.typeform.com/to/UgVdRQ?slug=2026-12-12-accra-linux">Post-workshop Survey</a>
                 {% elsif site.incubator_post_survey %}
                 <div class="alert alert-danger">
                 WARNING: you have defined custom pre- and/or post-survey links for
